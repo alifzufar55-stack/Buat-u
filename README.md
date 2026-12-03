@@ -1,2 +1,2 @@
-# Buat-u
+# BuatU
 Buka aja
